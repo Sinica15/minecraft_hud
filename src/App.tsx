@@ -68,6 +68,7 @@ export default function App() {
                 onZipUpload={setZipFile}
                 onClearPack={() => setZipFile(null)}
                 hasUserPack={texCtx.hasUserPack}
+                isLoadingPack={texCtx.isLoading}
                 canvasRef={canvasRef}
               />
               <main className="flex-1 flex items-center justify-center overflow-auto p-8">

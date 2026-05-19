@@ -2,7 +2,7 @@
 
 A browser-based tool for generating Minecraft-style HUD screenshots — hotbar, health/armor/hunger bars, XP bar — as transparent-background PNGs ready for video overlays. Includes a nickname generator with the authentic MC bitmap font.
 
-**[Live demo →](https://vlad_sinica.github.io/minecraft_hud/)**
+**[Live demo →](https://sinica15.github.io/minecraft_hud/)**
 
 ---
 

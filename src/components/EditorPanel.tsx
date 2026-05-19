@@ -12,10 +12,11 @@ interface Props {
   onZipUpload: (file: File) => void
   onClearPack: () => void
   hasUserPack: boolean
+  isLoadingPack: boolean
   canvasRef: RefObject<HTMLCanvasElement | null>
 }
 
-export default function EditorPanel({ hud, onChange, onZipUpload, onClearPack, hasUserPack, canvasRef }: Props) {
+export default function EditorPanel({ hud, onChange, onZipUpload, onClearPack, hasUserPack, isLoadingPack, canvasRef }: Props) {
   function setStatus(status: StatusState) {
     onChange({ ...hud, status })
   }
@@ -33,14 +34,14 @@ export default function EditorPanel({ hud, onChange, onZipUpload, onClearPack, h
   }
 
   return (
-    <aside className="w-72 flex-shrink-0 bg-stone-800 border-r border-stone-700 flex flex-col overflow-y-auto">
+    <aside className="w-72 shrink-0 bg-stone-800 border-r border-stone-700 flex flex-col overflow-y-auto">
       <div className="p-4 border-b border-stone-700">
         <h1 className="text-white font-bold text-base tracking-tight">Minecraft HUD</h1>
         <p className="text-stone-500 text-xs">PNG generator</p>
       </div>
 
       <div className="p-4 space-y-5 flex-1">
-        <TexturePackUpload onUpload={onZipUpload} hasUserPack={hasUserPack} onClear={onClearPack} />
+        <TexturePackUpload onUpload={onZipUpload} hasUserPack={hasUserPack} isLoading={isLoadingPack} onClear={onClearPack} />
 
         <hr className="border-stone-700" />
 

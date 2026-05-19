@@ -8,6 +8,7 @@ export interface TexturePackContext {
   // ascii.png bitmap font (128×128, 16×16 grid of 8×8 char cells)
   bitmapFont: HTMLImageElement | null
   hasUserPack: boolean
+  isLoading: boolean
 }
 
 export const DEFAULT_TEXTURE_CONTEXT: TexturePackContext = {
@@ -16,4 +17,5 @@ export const DEFAULT_TEXTURE_CONTEXT: TexturePackContext = {
   blockTextures: new Map(),
   bitmapFont: null,
   hasUserPack: false,
+  isLoading: false,
 }

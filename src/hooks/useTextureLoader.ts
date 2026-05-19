@@ -31,6 +31,7 @@ export function useTextureLoader(file: File | null): TexturePackContext {
       return
     }
 
+    setCtx(prev => ({ ...prev, isLoading: true }))
     const urls: string[] = []
     let cancelled = false
 
@@ -101,7 +102,7 @@ export function useTextureLoader(file: File | null): TexturePackContext {
         }
 
         if (!cancelled) {
-          setCtx({ sprites, itemTextures, blockTextures, bitmapFont, hasUserPack: true })
+          setCtx({ sprites, itemTextures, blockTextures, bitmapFont, hasUserPack: true, isLoading: false })
         } else {
           urls.forEach(u => URL.revokeObjectURL(u))
         }
