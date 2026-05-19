@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'MinecraftSeven';
+  src: url('./assets/fonts/minecraft-seven-2.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #1c1917;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+}
