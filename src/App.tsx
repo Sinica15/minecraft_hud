@@ -23,7 +23,7 @@ export default function App() {
   const [zipFile, setZipFile] = useState<File | null>(null)
 
   useEffect(() => {
-    fetch('/default-textures.zip')
+    fetch(`${import.meta.env.BASE_URL}default-textures.zip`)
       .then(r => r.blob())
       .then(blob => setZipFile(new File([blob], 'default-textures.zip')))
       .catch(() => {})
