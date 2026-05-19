@@ -42,7 +42,7 @@ export default function App() {
 
         {/* Tab bar */}
         <nav className="flex items-center gap-1 px-4 h-10 bg-stone-800 border-b border-stone-700 shrink-0">
-          <span className="text-stone-500 text-xs font-mono font-bold mr-3 select-none">mncr</span>
+          <span className="text-stone-500 text-xs font-mono font-bold mr-3 select-none">minecraft_hud</span>
           {TABS.map(t => (
             <button
               key={t.id}
